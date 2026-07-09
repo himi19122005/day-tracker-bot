@@ -1,0 +1,5 @@
+.env
+credentials.json
+text.py
+__pycache__/
+*.pyc
